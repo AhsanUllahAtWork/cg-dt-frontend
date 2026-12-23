@@ -1,11 +1,11 @@
 # Doctor Tracker — Frontend Client
 
-| Item                       | Value                           |
-| -------------------------- | ------------------------------- |
-| **Live Application URL**   | `[Add Deployed Frontend URL]`   |
-| **Backend API Repository** | `[Add Backend GitHub Repo URL]` |
-| **Demo Login Email**       | `admin@doctortracker.com`       |
-| **Demo Login Password**    | `Admin@123456`                  |
+| Item                       | Value                                             |
+| -------------------------- | ------------------------------------------------- |
+| **Live Application URL**   | https://cg-doctor-tracker.netlify.app/login       |
+| **Backend API Repository** | https://github.com/AhsanUllahAtWork/cg-dt-backend |
+| **Demo Login Email**       | `admin@doctortracker.com`                         |
+| **Demo Login Password**    | `Admin@123456`                                    |
 
 The credentials are the seeded admin account (the backend seed script's default, also used by the built-in mock). Every page except `/login` requires them.
 
@@ -34,7 +34,7 @@ npm run dev                   # http://localhost:4000
 ### 2. Clone and install
 
 ```bash
-git clone <frontend-repo-url> cg-dt-frontend
+git clone https://github.com/AhsanUllahAtWork/cg-dt-frontend.git
 cd cg-dt-frontend
 npm install
 ```
