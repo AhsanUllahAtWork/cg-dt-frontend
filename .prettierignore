@@ -1,0 +1,11 @@
+node_modules
+.next
+package-lock.json
+skills-lock.json
+.agents
+.claude
+components/ui
+frontend-requirements.md
+test-results
+playwright-report
+next-env.d.ts
