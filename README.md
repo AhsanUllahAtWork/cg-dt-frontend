@@ -2,7 +2,7 @@
 
 | Item                       | Value                                             |
 | -------------------------- | ------------------------------------------------- |
-| **Live Application URL**   | https://cg-doctor-tracker.netlify.app/login       |
+| **Live Application URL**   | [https://doctor-tracker-aavc.onrender.com/login](https://doctor-tracker-aavc.onrender.com/login)       |
 | **Backend API Repository** | https://github.com/AhsanUllahAtWork/cg-dt-backend |
 | **Demo Login Email**       | `admin@doctortracker.com`                         |
 | **Demo Login Password**    | `Admin@123456`                                    |
